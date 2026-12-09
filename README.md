@@ -25,11 +25,3 @@
 | [build-actions](https://github.com/djbadboyvip/build-actions) | 超简单的在线编译 OpenWrt 固件 |
 
 > 更多：[全部 35 个公开仓库](https://github.com/djbadboyvip?tab=repositories)
-
-## 🛠️ 技术栈
-
-<div align="center">
-
-[![Tech Stack](https://skillicons.dev/icons?i=shell,docker,js,ts,python,html,git,linux&theme=light)](https://github.com/djbadboyvip)
-
-</div>
